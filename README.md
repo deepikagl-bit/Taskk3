@@ -1,4 +1,34 @@
-# Interview Questions – Task 3 (Vulnerability Scanning)
+Task 3 — Basic Vulnerability Scan
+Name: deepika Gl
+Tool used: Nessus Essentials (free for education)
+Target: Local machine (127.0.0.1 / 192.168.x.x)
+Date: 25 Sept 2025
+
+Steps Performed
+Installed Nessus Essentials from Tenable and registered with activation code.
+Accessed Nessus web UI at https://localhost:8834 and created an admin account.
+Configured a Basic Network Scan with my local IP as target.
+Launched the scan and waited for results.
+Exported results in PDF and .nessus format.
+Took screenshots of setup, results summary, and one vulnerability detail.
+Documented vulnerabilities in vuln_report.md with priority and remediation.
+Answered interview questions in answers_interview_questions.md.
+Repository Structure
+task3-vulnscan/
+├─ README.md
+├─ reports/
+│  ├─ nessus-report.pdf
+│  └─ nessus-report.nessus
+├─ screenshots/
+│  ├─ scan_setup.png
+│  ├─ results_summary.png
+│  └─ vuln_example.png
+├─ vuln_report.md
+└─ answers_interview_questions.md
+Notes
+Only scanned my own machine for ethical and legal reasons.
+Results may vary on different systems.
+For deeper analysis, a credentialed scan could be used, but credentials are not stored in this # Interview Questions – Task 3 (Vulnerability Scanning)
 
 ---
 
